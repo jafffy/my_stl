@@ -1,0 +1,12 @@
+# 빌드 산출물
+test_my_vector_easy
+test_my_list_easy
+test_my_vector
+test_my_list
+*.o
+*.d
+*.dSYM/
+*.gch
+
+# macOS
+.DS_Store
